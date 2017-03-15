@@ -12,3 +12,8 @@ Using the `--help` flag will give you a fill list of parameters and user inputs.
 martin@desktop:~$ ./alfsc  --help
 
 ```
+
+#### Running a Pairwise comparison
+
+A pairwise comparison takes a single sequence file e.g fasta/fastq file (either compressed or not) and compares each sequence with every other sequence in the file.
+
