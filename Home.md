@@ -1,3 +1,3 @@
 ## ALFSC Manual
 
-[]()
+[Installation](Installation)
