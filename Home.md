@@ -1,5 +1,3 @@
-# ALFSC Manual
+## ALFSC Manual
 
-* Quick start examples
-* Distances
-* FAQ
+[]()
