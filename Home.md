@@ -18,13 +18,13 @@ martin@desktop:~$ ./alfsc  --help
 A pairwise comparison takes a single sequence file e.g fasta/fastq file (either compressed or not) and compares each sequence with every other sequence in the file.
 
 ```
-./alfsc -p example_data/yeast.fasta -o pw_out.txt
+martin@desktop:~$ alfsc -p example_data/yeast.fasta -o pw_out.txt
 ```
 
 and this will provide a file like this;
 
 ```
-mvickers@n108379:~/development/alfsc$ cat pw_out.txt
+martin@desktop:~$ cat pw_out.txt
 0 0.000422864 0.000318681 0.000734269 0.000362875 0.000315886 0.00061686 0.000287269 0.000220177 0.000354617 0.000649897 0.000409018 0.00050799 0.000252231 0.00056972 0.00068187 0.163322 
 0.000422864 0 0.000127697 6.89528e-05 5.02507e-05 8.64419e-05 4.20087e-05 3.66776e-05 0.000121983 4.53517e-05 3.97859e-05 3.60071e-05 2.55431e-05 6.16418e-05 3.57859e-05 4.63659e-05 0.153985 
 0.000318681 0.000127697 0 0.000215888 8.16456e-05 0.000103578 0.000165544 6.7005e-05 0.000180248 8.70964e-05 0.000199469 0.000125357 0.000128728 8.70925e-05 0.000148995 0.000193593 0.153109 
