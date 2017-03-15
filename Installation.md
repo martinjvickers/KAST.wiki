@@ -117,3 +117,7 @@ VERSION
     SeqAn version: 2.2.1
 
 ```
+
+## Install from Source
+
+TODO
