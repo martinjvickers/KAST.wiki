@@ -43,3 +43,30 @@ martin@desktop:~$ cat pw_out.txt
 0.00068187 4.63659e-05 0.000193593 1.5376e-05 8.99232e-05 0.000150868 2.43219e-05 0.00010138 0.000236583 7.48433e-05 1.33793e-05 6.07092e-05 3.10126e-05 0.000135633 2.05117e-05 0 0.151051 
 0.163322 0.153985 0.153109 0.150208 0.153146 0.156086 0.150955 0.154926 0.158479 0.154603 0.151554 0.154489 0.152504 0.15697 0.151549 0.151051 0 
 ```
+
+#### Running a Reference/Query type search
+
+This mode will take two sequence files e.g fasta/fastq files (either compressed or not). One a reference and the other a query. This will search for each sequence in the query and find the closest sequences in the reference. 
+
+The number of closest reference sequences returned is a variable that can be defined by the user. The default is `10`. 
+
+```
+martin@desktop:~$ alfsc -q example_data/seq1.fa -r example_data/yeast.fasta -o out.txt
+```
+
+which will provide you with a file
+
+```
+martin@desktop:~$ cat out.txt 
+############################ seq1
+I 0.173462
+IX 0.175214
+VI 0.177702
+XIV 0.177855
+III 0.179136
+VIII 0.179346
+V 0.179641
+XII 0.17967
+X 0.180426
+II 0.181249
+```
