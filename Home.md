@@ -4,6 +4,8 @@ After installing the software from the Static Binary or by Source, See [Installa
 
 ### Quick start examples
 
+Below are the two main examples of ALFSC usage using default parameters. Ensure that you take a look at the complete list of parameters which can be changed, including enabling multiple CPU cores, kmer size, distance types and many more.
+
 #### Getting a full list of ALFSC variables
 
 Using the `--help` flag will give you a fill list of parameters and user inputs.
