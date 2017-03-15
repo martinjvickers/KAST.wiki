@@ -13,11 +13,7 @@ martin@desktop:~$ wget https://github.com/martinjvickers/alfsc/releases/download
 --2017-03-15 09:47:38--  https://github.com/martinjvickers/alfsc/releases/download/testing_0.0.6/alfsc_testing_0.0.6.tar.gz
 Resolving github.com (github.com)... 192.30.253.113, 192.30.253.112
 Connecting to github.com (github.com)|192.30.253.113|:443... connected.
-HTTP request sent, awaiting response... 302 Found
-Location: https://github-cloud.s3.amazonaws.com/releases/78658349/5712f148-04ba-11e7-8ead-bf334ad7b2fb.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAISTNZFOVBIJMK3TQ%2F20170315%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20170315T094739Z&X-Amz-Expires=300&X-Amz-Signature=820e2588d18b1ed560c5ace297ca527e128279f91de0973005417b3f28afccb3&X-Amz-SignedHeaders=host&actor_id=0&response-content-disposition=attachment%3B%20filename%3Dalfsc_testing_0.0.6.tar.gz&response-content-type=application%2Foctet-stream [following]
---2017-03-15 09:47:39--  https://github-cloud.s3.amazonaws.com/releases/78658349/5712f148-04ba-11e7-8ead-bf334ad7b2fb.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAISTNZFOVBIJMK3TQ%2F20170315%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20170315T094739Z&X-Amz-Expires=300&X-Amz-Signature=820e2588d18b1ed560c5ace297ca527e128279f91de0973005417b3f28afccb3&X-Amz-SignedHeaders=host&actor_id=0&response-content-disposition=attachment%3B%20filename%3Dalfsc_testing_0.0.6.tar.gz&response-content-type=application%2Foctet-stream
-Resolving github-cloud.s3.amazonaws.com (github-cloud.s3.amazonaws.com)... 54.231.115.59
-Connecting to github-cloud.s3.amazonaws.com (github-cloud.s3.amazonaws.com)|54.231.115.59|:443... connected.
+...
 HTTP request sent, awaiting response... 200 OK
 Length: 1151139 (1.1M) [application/octet-stream]
 Saving to: ‘alfsc_testing_0.0.6.tar.gz’
