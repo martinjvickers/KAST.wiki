@@ -1,4 +1,4 @@
-## Static Binary Installation
+## Static Binary Quick start
 
 This is the easiest way to use ALFSC if you are starting out and your system is compatible with this. All you need to so is download the latest release and copy this either into your working directory for you to use.
 
