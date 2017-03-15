@@ -10,7 +10,6 @@ Using the `--help` flag will give you a fill list of parameters and user inputs.
 
 ```
 martin@desktop:~$ ./alfsc  --help
-
 ```
 
 #### Running a Pairwise comparison
