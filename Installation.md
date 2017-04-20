@@ -23,17 +23,17 @@ Saving to: ‘alfsc_testing_0.0.6.tar.gz’
 2017-03-15 09:47:41 (1.15 MB/s) - ‘KAST_testing_0.0.6.tar.gz’ saved [1151139/1151139]
 
 martin@desktop:~$ tar xvfz KAST_testing_0.0.6.tar.gz 
-alfsc
+kast
 martin@desktop:~$ ./kast 
 KAST - Alignment-free sequence comparison.
 ===========================================
     kast -q query.fasta -r reference.fasta -o results.txt [OPTIONS]
-    alfsc -p mydata.fasta -o results.txt [OPTIONS]
+    kast -p mydata.fasta -o results.txt [OPTIONS]
     Try 'kast --help' for more information.
 
 VERSION
     Last update: March 2017
-    alfsc version: 0.0.5
+    KAST version: 0.0.5
     SeqAn version: 2.2.1
 
 ```
@@ -46,7 +46,7 @@ This can be resolved by adding the `kast` binary file into a location that your 
 
 ### Personal home directory install
 
-This is probably the preferred way of installing the ALFSC binary if you are on a multi-user machine without admin rights or do not wish to install system wide. There are three simple steps;
+This is probably the preferred way of installing the KAST binary if you are on a multi-user machine without admin rights or do not wish to install system wide. There are three simple steps;
 
 * Create a local `bin` directory in your home directory
 * Move/Copy the `kast` binary to the `bin` directory
