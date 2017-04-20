@@ -16,7 +16,7 @@ Connecting to github.com (github.com)|192.30.253.113|:443... connected.
 ...
 HTTP request sent, awaiting response... 200 OK
 Length: 1151139 (1.1M) [application/octet-stream]
-Saving to: ‘alfsc_testing_0.0.6.tar.gz’
+Saving to: ‘kast_testing_0.0.6.tar.gz’
 
 100%[======================================>] 1,151,139   1.15MB/s   in 1.0s   
 
@@ -59,7 +59,7 @@ martin@desktop:~$ mkdir ~/bin
 martin@desktop:~$ mv kast ~/bin
 ```
 
-At this point, if you can simply type `alfsc` and see the following;
+At this point, if you can simply type `kast` and see the following;
 
 ```
 martin@desktop:~$ kast
@@ -71,7 +71,7 @@ KAST - Alignment-free sequence comparison.
 
 VERSION
     Last update: March 2017
-    alfsc version: 0.0.5
+    kast version: 0.0.5
     SeqAn version: 2.2.1
 ```
 
@@ -95,7 +95,7 @@ Using your favourite command line text editor e.g. `nano`, `vi`, `emacs` etc., o
 
 ### With admin rights on a local machine
 
-You can move or copy `alfsc` into your `/usr/local/bin` directory.
+You can move or copy `kast` into your `/usr/local/bin` directory.
 
 ```
 martin@desktop:~$ tar xvfz KAST_testing_0.0.6.tar.gz 
@@ -113,7 +113,7 @@ kast - Alignment-free sequence comparison.
 
 VERSION
     Last update: March 2017
-    alfsc version: 0.0.5
+    kast version: 0.0.5
     SeqAn version: 2.2.1
 
 ```
