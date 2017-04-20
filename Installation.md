@@ -1,6 +1,6 @@
 ## Static Binary Quick start
 
-This is the easiest way to use ALFSC if you are starting out and your system is compatible with this. All you need to so is download the latest release and copy this either into your working directory for you to use.
+This is the easiest way to use KAST if you are starting out and your system is compatible with this. All you need to so is download the latest release and copy this either into your working directory for you to use.
 
 * Download the the latest release using `wget` 
 * Use `tar xvfz` to uncompress and extract the binary
@@ -9,8 +9,8 @@ This is the easiest way to use ALFSC if you are starting out and your system is 
 e.g.
 
 ```
-martin@desktop:~$ wget https://github.com/martinjvickers/alfsc/releases/download/testing_0.0.6/alfsc_testing_0.0.6.tar.gz
---2017-03-15 09:47:38--  https://github.com/martinjvickers/alfsc/releases/download/testing_0.0.6/alfsc_testing_0.0.6.tar.gz
+martin@desktop:~$ wget https://github.com/martinjvickers/KAST/releases/download/testing_0.0.6/KAST_testing_0.0.6.tar.gz
+--2017-03-15 09:47:38--  https://github.com/martinjvickers/KAST/releases/download/testing_0.0.6/KAST_testing_0.0.6.tar.gz
 Resolving github.com (github.com)... 192.30.253.113, 192.30.253.112
 Connecting to github.com (github.com)|192.30.253.113|:443... connected.
 ...
@@ -20,16 +20,16 @@ Saving to: ‘alfsc_testing_0.0.6.tar.gz’
 
 100%[======================================>] 1,151,139   1.15MB/s   in 1.0s   
 
-2017-03-15 09:47:41 (1.15 MB/s) - ‘alfsc_testing_0.0.6.tar.gz’ saved [1151139/1151139]
+2017-03-15 09:47:41 (1.15 MB/s) - ‘KAST_testing_0.0.6.tar.gz’ saved [1151139/1151139]
 
-martin@desktop:~$ tar xvfz alfsc_testing_0.0.6.tar.gz 
+martin@desktop:~$ tar xvfz KAST_testing_0.0.6.tar.gz 
 alfsc
-martin@desktop:~$ ./alfsc 
-alfsc - Alignment-free sequence comparison.
+martin@desktop:~$ ./kast 
+KAST - Alignment-free sequence comparison.
 ===========================================
-    alfsc -q query.fasta -r reference.fasta -o results.txt [OPTIONS]
+    kast -q query.fasta -r reference.fasta -o results.txt [OPTIONS]
     alfsc -p mydata.fasta -o results.txt [OPTIONS]
-    Try 'alfsc --help' for more information.
+    Try 'kast --help' for more information.
 
 VERSION
     Last update: March 2017
@@ -38,36 +38,36 @@ VERSION
 
 ```
 
-## Making ALFSC accessible in your local environment
+## Making KAST accessible in your local environment
 
-When you download ALFSC you can run it in the directory where you downloaded it from by simply typing `./alfsc`. Note that the `./` is needed. However this has disadvantages as you either have to put all the data you wish to process into that directory or refer to the location of ALFSC in full.
+When you download KAST you can run it in the directory where you downloaded it from by simply typing `./kast`. Note that the `./` is needed. However this has disadvantages as you either have to put all the data you wish to process into that directory or refer to the location of KAST in full.
 
-This can be resolved by adding the `alfsc` binary file into a location that your Linux operating system searches for when typing in a command. There are several ways to do this.
+This can be resolved by adding the `kast` binary file into a location that your Linux operating system searches for when typing in a command. There are several ways to do this.
 
 ### Personal home directory install
 
 This is probably the preferred way of installing the ALFSC binary if you are on a multi-user machine without admin rights or do not wish to install system wide. There are three simple steps;
 
 * Create a local `bin` directory in your home directory
-* Move/Copy the `alfsc` binary to the `bin` directory
+* Move/Copy the `kast` binary to the `bin` directory
 * Ensure your Linux environment is search for your local `bin` directory. (If not, add it to your environment)
 
 e.g.
 
 ```
 martin@desktop:~$ mkdir ~/bin
-martin@desktop:~$ mv alfsc ~/bin
+martin@desktop:~$ mv kast ~/bin
 ```
 
 At this point, if you can simply type `alfsc` and see the following;
 
 ```
-martin@desktop:~$ alfsc
-alfsc - Alignment-free sequence comparison.
+martin@desktop:~$ kast
+KAST - Alignment-free sequence comparison.
 ===========================================
-    alfsc -q query.fasta -r reference.fasta -o results.txt [OPTIONS]
-    alfsc -p mydata.fasta -o results.txt [OPTIONS]
-    Try 'alfsc --help' for more information.
+    kast -q query.fasta -r reference.fasta -o results.txt [OPTIONS]
+    kast -p mydata.fasta -o results.txt [OPTIONS]
+    Try 'kast --help' for more information.
 
 VERSION
     Last update: March 2017
@@ -98,18 +98,18 @@ Using your favourite command line text editor e.g. `nano`, `vi`, `emacs` etc., o
 You can move or copy `alfsc` into your `/usr/local/bin` directory.
 
 ```
-martin@desktop:~$ tar xvfz alfsc_testing_0.0.6.tar.gz 
-alfsc
-martin@desktop:~$ alfsc
-alfsc: command not found
-martin@desktop:~$ sudo mv alfsc /usr/local/bin/
+martin@desktop:~$ tar xvfz KAST_testing_0.0.6.tar.gz 
+kast
+martin@desktop:~$ kast
+kast: command not found
+martin@desktop:~$ sudo mv kast /usr/local/bin/
 [sudo] password for martin: 
-martin@desktop:~$ alfsc
-alfsc - Alignment-free sequence comparison.
+martin@desktop:~$ kast
+kast - Alignment-free sequence comparison.
 ===========================================
-    alfsc -q query.fasta -r reference.fasta -o results.txt [OPTIONS]
-    alfsc -p mydata.fasta -o results.txt [OPTIONS]
-    Try 'alfsc --help' for more information.
+    kast -q query.fasta -r reference.fasta -o results.txt [OPTIONS]
+    kast -p mydata.fasta -o results.txt [OPTIONS]
+    Try 'kast --help' for more information.
 
 VERSION
     Last update: March 2017
