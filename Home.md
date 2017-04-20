@@ -1,17 +1,17 @@
-## ALFSC Manual
+## KAST Manual
 
 After installing the software from the Static Binary or by Source, See [Installation](Installation) guide. Here are a few example to get you started.
 
 ### Quick start examples
 
-Below are the two main examples of ALFSC usage using default parameters. Ensure that you take a look at the complete list of parameters which can be changed, including enabling multiple CPU cores, kmer size, distance types and many more.
+Below are the two main examples of KAST usage using default parameters. Ensure that you take a look at the complete list of parameters which can be changed, including enabling multiple CPU cores, kmer size, distance types and many more.
 
-#### Getting a full list of ALFSC variables
+#### Getting a full list of KAST variables
 
 Using the `--help` flag will give you a fill list of parameters and user inputs.
 
 ```
-martin@desktop:~$ ./alfsc  --help
+martin@desktop:~$ kast  --help
 ```
 
 #### Running a Pairwise comparison
@@ -19,7 +19,7 @@ martin@desktop:~$ ./alfsc  --help
 A pairwise comparison takes a single sequence file e.g fasta/fastq file (either compressed or not) and compares each sequence with every other sequence in the file.
 
 ```
-martin@desktop:~$ alfsc -p example_data/yeast.fasta -o pw_out.txt
+martin@desktop:~$ kast -p example_data/yeast.fasta -o pw_out.txt
 ```
 
 and this will provide a file like this;
@@ -52,7 +52,7 @@ This mode will take two sequence files e.g fasta/fastq files (either compressed 
 The number of closest reference sequences returned is a variable that can be defined by the user. The default is `10`. 
 
 ```
-martin@desktop:~$ alfsc -q example_data/seq1.fa -r example_data/yeast.fasta -o out.txt
+martin@desktop:~$ kast -q example_data/seq1.fa -r example_data/yeast.fasta -o out.txt
 ```
 
 which will provide you with a file
