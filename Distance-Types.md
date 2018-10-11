@@ -1,11 +1,39 @@
 Here you will find complete descriptions of all the alignment-free distance measures implemented with KAST along with references.  
 
+## Euclid (AKA Euler or Euclidean Distance)
+
+To select Euclid as a distance measurement within KAST, use the `-t euclid` flag.
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=Eu(\mathbf{f}_{X},\mathbf{f}_{Y})=\left&space;(&space;\sum_{i=1}^{4^{k}}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|^2&space;\right&space;)&space;^{1/2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Eu(\mathbf{f}_{X},\mathbf{f}_{Y})=\left&space;(&space;\sum_{i=1}^{4^{k}}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|^2&space;\right&space;)&space;^{1/2}" title="Eu(\mathbf{f}_{X},\mathbf{f}_{Y})=\left ( \sum_{i=1}^{4^{k}}\left | f_{X,i}-f_{Y,i} \right |^2 \right ) ^{1/2}" /></a>
+
+## Manhattan
+
+To select Manhattan as a distance measurement within KAST, use the `-t manhattan` flag.
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=Ma(\mathbf{f}_{X},\mathbf{f}_{Y})=\sum_{i=1}^{4^{k}}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Ma(\mathbf{f}_{X},\mathbf{f}_{Y})=\sum_{i=1}^{4^{k}}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|" title="Ma(\mathbf{f}_{X},\mathbf{f}_{Y})=\sum_{i=1}^{4^{k}}\left | f_{X},i-f_{Y,i} \right |" /></a>
+
 ## d2
 
 To select d2 as a distance measurement within KAST, use the `-t d2` flag.
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=D_{2}(C_{X},C_{Y})=\sum_{i=1}^{4^{k}}C_{X,i}&space;C_{Y,i}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?D_{2}(C_{X},C_{Y})=\sum_{i=1}^{4^{k}}C_{X,i}&space;C_{Y,i}" title="D_{2}(C_{X},C_{Y})=\sum_{i=1}^{4^{k}}C_{X},i C_{Y},i" /></a>
 
+
+
+## S2 (AKA dAI)
+
+To select S2 as a distance measurement within KAST, use the `-t dai` flag.
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=H_X=\sum_{i=1}^{4^k}\varphi_{X,i}\ln\frac{2_{\varphi_{X,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}},H_Y=\sum_{i=1}^{4^k}\varphi_{Y,i}\ln\frac{2_{\varphi_{Y,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?H_X=\sum_{i=1}^{4^k}\varphi_{X,i}\ln\frac{2_{\varphi_{X,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}},H_Y=\sum_{i=1}^{4^k}\varphi_{Y,i}\ln\frac{2_{\varphi_{Y,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}}" title="H_X=\sum_{i=1}^{4^k}\varphi_{X,i}\ln\frac{2_{\varphi_{X,i}}}{\varphi_{X,i}+\varphi_{Y,i}},H_Y=\sum_{i=1}^{4^k}\varphi_{Y,i}\ln\frac{2_{\varphi_{Y,i}}}{\varphi_{X,i}+\varphi_{Y,i}}" /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=S2.k.r(\vartheta_X,\vartheta_Y)=\begin{cases}&space;0&space;&&space;\text{&space;if&space;}&space;\vartheta_X&space;=&space;\vartheta_Y&space;\\&space;\frac{1}{4^{k}}&space;(H_X&space;&plus;H_Y)&plus;2\ln&space;2&space;&&space;\text{&space;else&space;}&space;\end{cases}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?S2.k.r(\vartheta_X,\vartheta_Y)=\begin{cases}&space;0&space;&&space;\text{&space;if&space;}&space;\vartheta_X&space;=&space;\vartheta_Y&space;\\&space;\frac{1}{4^{k}}&space;(H_X&space;&plus;H_Y)&plus;2\ln&space;2&space;&&space;\text{&space;else&space;}&space;\end{cases}" title="S2.k.r(\vartheta_X,\vartheta_Y)=\begin{cases} 0 & \text{ if } \vartheta_X = \vartheta_Y \\ \frac{1}{4^{k}} (H_X +H_Y)+2\ln 2 & \text{ else } \end{cases}" /></a>
+
+
+## Chebyshev
+
+To select Chebyshev as a distance measurement within KAST, use the `-t chebyshev` flag.
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=Ch(\mathbf{f}_{X},\mathbf{f}_{Y})=\max_{1\leq&space;i\leq&space;4^k}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Ch(\mathbf{f}_{X},\mathbf{f}_{Y})=\max_{1\leq&space;i\leq&space;4^k}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|" title="Ch(\mathbf{f}_{X},\mathbf{f}_{Y})=\max_{1\leq i\leq 4^k}\left | f_{X,i}-f_{Y,i} \right |" /></a>
 
 ## Normalised Google Distance
 
@@ -19,31 +47,6 @@ To select Bray-Curtis as a distance measurement within KAST, use the `-t bc` fla
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=BC_{ij}=&space;\frac{\sum&space;x_{i}-x_{j}}{\sum&space;\left&space;(&space;x_{i}&plus;x_{j}&space;\right&space;)}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?BC_{ij}=&space;\frac{\sum&space;x_{i}-x_{j}}{\sum&space;\left&space;(&space;x_{i}&plus;x_{j}&space;\right&space;)}" title="BC_{ij}= \frac{\sum x_{i}-x_{j}}{\sum \left ( x_{i}+x_{j} \right )}" /></a>
 
-## S2 (AKA dAI)
-
-To select S2 as a distance measurement within KAST, use the `-t dai` flag.
-
-<a href="https://www.codecogs.com/eqnedit.php?latex=H_X=\sum_{i=1}^{4^k}\varphi_{X,i}\ln\frac{2_{\varphi_{X,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}},H_Y=\sum_{i=1}^{4^k}\varphi_{Y,i}\ln\frac{2_{\varphi_{Y,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?H_X=\sum_{i=1}^{4^k}\varphi_{X,i}\ln\frac{2_{\varphi_{X,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}},H_Y=\sum_{i=1}^{4^k}\varphi_{Y,i}\ln\frac{2_{\varphi_{Y,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}}" title="H_X=\sum_{i=1}^{4^k}\varphi_{X,i}\ln\frac{2_{\varphi_{X,i}}}{\varphi_{X,i}+\varphi_{Y,i}},H_Y=\sum_{i=1}^{4^k}\varphi_{Y,i}\ln\frac{2_{\varphi_{Y,i}}}{\varphi_{X,i}+\varphi_{Y,i}}" /></a>
-
-<a href="https://www.codecogs.com/eqnedit.php?latex=S2.k.r(\vartheta_X,\vartheta_Y)=\begin{cases}&space;0&space;&&space;\text{&space;if&space;}&space;\vartheta_X&space;=&space;\vartheta_Y&space;\\&space;\frac{1}{4^{k}}&space;(H_X&space;&plus;H_Y)&plus;2\ln&space;2&space;&&space;\text{&space;else&space;}&space;\end{cases}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?S2.k.r(\vartheta_X,\vartheta_Y)=\begin{cases}&space;0&space;&&space;\text{&space;if&space;}&space;\vartheta_X&space;=&space;\vartheta_Y&space;\\&space;\frac{1}{4^{k}}&space;(H_X&space;&plus;H_Y)&plus;2\ln&space;2&space;&&space;\text{&space;else&space;}&space;\end{cases}" title="S2.k.r(\vartheta_X,\vartheta_Y)=\begin{cases} 0 & \text{ if } \vartheta_X = \vartheta_Y \\ \frac{1}{4^{k}} (H_X +H_Y)+2\ln 2 & \text{ else } \end{cases}" /></a>
-
-## Euclid (AKA Euler or Euclidean Distance)
-
-To select Euclid as a distance measurement within KAST, use the `-t euclid` flag.
-
-<a href="https://www.codecogs.com/eqnedit.php?latex=Eu(\mathbf{f}_{X},\mathbf{f}_{Y})=\left&space;(&space;\sum_{i=1}^{4^{k}}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|^2&space;\right&space;)&space;^{1/2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Eu(\mathbf{f}_{X},\mathbf{f}_{Y})=\left&space;(&space;\sum_{i=1}^{4^{k}}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|^2&space;\right&space;)&space;^{1/2}" title="Eu(\mathbf{f}_{X},\mathbf{f}_{Y})=\left ( \sum_{i=1}^{4^{k}}\left | f_{X,i}-f_{Y,i} \right |^2 \right ) ^{1/2}" /></a>
-
-## Manhattan
-
-To select Manhattan as a distance measurement within KAST, use the `-t manhattan` flag.
-
-<a href="https://www.codecogs.com/eqnedit.php?latex=Ma(\mathbf{f}_{X},\mathbf{f}_{Y})=\sum_{i=1}^{4^{k}}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Ma(\mathbf{f}_{X},\mathbf{f}_{Y})=\sum_{i=1}^{4^{k}}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|" title="Ma(\mathbf{f}_{X},\mathbf{f}_{Y})=\sum_{i=1}^{4^{k}}\left | f_{X},i-f_{Y,i} \right |" /></a>
-
-## Chebyshev
-
-To select Chebyshev as a distance measurement within KAST, use the `-t chebyshev` flag.
-
-<a href="https://www.codecogs.com/eqnedit.php?latex=Ch(\mathbf{f}_{X},\mathbf{f}_{Y})=\max_{1\leq&space;i\leq&space;4^k}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Ch(\mathbf{f}_{X},\mathbf{f}_{Y})=\max_{1\leq&space;i\leq&space;4^k}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|" title="Ch(\mathbf{f}_{X},\mathbf{f}_{Y})=\max_{1\leq i\leq 4^k}\left | f_{X,i}-f_{Y,i} \right |" /></a>
 
 # Markov Based Measures
 
