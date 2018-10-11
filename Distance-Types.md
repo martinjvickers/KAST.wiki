@@ -1,5 +1,9 @@
 ## d2
 
+To select d2 as a distance measurement within KAST, use the `-t d2` flag.
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=D_{2}(C_{X},C_{Y})=\sum_{i=1}^{4^{k}}C_{X},i&space;C_{Y},i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?D_{2}(C_{X},C_{Y})=\sum_{i=1}^{4^{k}}C_{X},i&space;C_{Y},i" title="D_{2}(C_{X},C_{Y})=\sum_{i=1}^{4^{k}}C_{X},i C_{Y},i" /></a>
+
 ## d2s
 
 ## d2star
