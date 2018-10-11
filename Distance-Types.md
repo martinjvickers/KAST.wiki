@@ -38,6 +38,12 @@ Reinert G, Chew D, Sun F, Waterman MS. Alignment-Free Sequence Comparison (I): S
 
 ## DAI
 
+## Euler
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=Eu(\mathbf{f}_{X},\mathbf{f}_{Y})=\left&space;(&space;\sum_{i=1}^{4^{k}}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|^2&space;\right&space;)&space;^{1/2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Eu(\mathbf{f}_{X},\mathbf{f}_{Y})=\left&space;(&space;\sum_{i=1}^{4^{k}}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|^2&space;\right&space;)&space;^{1/2}" title="Eu(\mathbf{f}_{X},\mathbf{f}_{Y})=\left ( \sum_{i=1}^{4^{k}}\left | f_{X,i}-f_{Y,i} \right |^2 \right ) ^{1/2}" /></a>
+
 ## Manhattan
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=Ma(\mathbf{f}_{X},\mathbf{f}_{Y})=\sum_{i=1}^{4^{k}}\left&space;|&space;f_{X},i-f_{Y,i}&space;\right&space;|" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Ma(\mathbf{f}_{X},\mathbf{f}_{Y})=\sum_{i=1}^{4^{k}}\left&space;|&space;f_{X},i-f_{Y,i}&space;\right&space;|" title="Ma(\mathbf{f}_{X},\mathbf{f}_{Y})=\sum_{i=1}^{4^{k}}\left | f_{X},i-f_{Y,i} \right |" /></a>
 
 ## Chebyshev
