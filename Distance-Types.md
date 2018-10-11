@@ -6,7 +6,11 @@ To select d2 as a distance measurement within KAST, use the `-t d2` flag.
 
 ## d2s
 
-## d2star
+Wang Y, Liu L, Chen L, Chen T, Sun F. Comparison of Metatranscriptomic Samples Based on k-Tuple Frequencies. Parkinson J, ed. PLoS ONE. 2014;9(1):e84348. doi:10.1371/journal.pone.0084348.
+
+## d2star (AKA d2*)
+
+Wang Y, Liu L, Chen L, Chen T, Sun F. Comparison of Metatranscriptomic Samples Based on k-Tuple Frequencies. Parkinson J, ed. PLoS ONE. 2014;9(1):e84348. doi:10.1371/journal.pone.0084348.
 
 ## D2S
 
