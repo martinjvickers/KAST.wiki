@@ -18,17 +18,6 @@ To select d2 as a distance measurement within KAST, use the `-t d2` flag.
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=D_{2}(C_{X},C_{Y})=\sum_{i=1}^{4^{k}}C_{X,i}&space;C_{Y,i}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?D_{2}(C_{X},C_{Y})=\sum_{i=1}^{4^{k}}C_{X,i}&space;C_{Y,i}" title="D_{2}(C_{X},C_{Y})=\sum_{i=1}^{4^{k}}C_{X},i C_{Y},i" /></a>
 
-
-
-## S2 (AKA dAI)
-
-To select S2 as a distance measurement within KAST, use the `-t dai` flag.
-
-<a href="https://www.codecogs.com/eqnedit.php?latex=H_X=\sum_{i=1}^{4^k}\varphi_{X,i}\ln\frac{2_{\varphi_{X,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}},H_Y=\sum_{i=1}^{4^k}\varphi_{Y,i}\ln\frac{2_{\varphi_{Y,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?H_X=\sum_{i=1}^{4^k}\varphi_{X,i}\ln\frac{2_{\varphi_{X,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}},H_Y=\sum_{i=1}^{4^k}\varphi_{Y,i}\ln\frac{2_{\varphi_{Y,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}}" title="H_X=\sum_{i=1}^{4^k}\varphi_{X,i}\ln\frac{2_{\varphi_{X,i}}}{\varphi_{X,i}+\varphi_{Y,i}},H_Y=\sum_{i=1}^{4^k}\varphi_{Y,i}\ln\frac{2_{\varphi_{Y,i}}}{\varphi_{X,i}+\varphi_{Y,i}}" /></a>
-
-<a href="https://www.codecogs.com/eqnedit.php?latex=S2.k.r(\vartheta_X,\vartheta_Y)=\begin{cases}&space;0&space;&&space;\text{&space;if&space;}&space;\vartheta_X&space;=&space;\vartheta_Y&space;\\&space;\frac{1}{4^{k}}&space;(H_X&space;&plus;H_Y)&plus;2\ln&space;2&space;&&space;\text{&space;else&space;}&space;\end{cases}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?S2.k.r(\vartheta_X,\vartheta_Y)=\begin{cases}&space;0&space;&&space;\text{&space;if&space;}&space;\vartheta_X&space;=&space;\vartheta_Y&space;\\&space;\frac{1}{4^{k}}&space;(H_X&space;&plus;H_Y)&plus;2\ln&space;2&space;&&space;\text{&space;else&space;}&space;\end{cases}" title="S2.k.r(\vartheta_X,\vartheta_Y)=\begin{cases} 0 & \text{ if } \vartheta_X = \vartheta_Y \\ \frac{1}{4^{k}} (H_X +H_Y)+2\ln 2 & \text{ else } \end{cases}" /></a>
-
-
 ## Chebyshev
 
 To select Chebyshev as a distance measurement within KAST, use the `-t chebyshev` flag.
@@ -62,6 +51,14 @@ To select D2S [2] as a distance measurement within KAST, use the `-t D2S` flag.
 To select D2Star [2] as a distance measurement within KAST, use the `-t D2Star` flag.
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=D_{2}^{*}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X,i}&space;\widetilde{C}_{Y,i}}{\sqrt{\sqrt{n_{X}P_{X,i}}\sqrt{n_{Y}P_{Y,i}}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?D_{2}^{*}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X,i}&space;\widetilde{C}_{Y,i}}{\sqrt{\sqrt{n_{X}P_{X,i}}\sqrt{n_{Y}P_{Y,i}}}}" title="D_{2}^{*}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X,i} \widetilde{C}_{Y,i}}{\sqrt{\sqrt{n_{X}P_{X,i}}\sqrt{n_{Y}P_{Y,i}}}}" /></a>
+
+## S2 (AKA dAI)
+
+To select S2 as a distance measurement within KAST, use the `-t dai` flag.
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=H_X=\sum_{i=1}^{4^k}\varphi_{X,i}\ln\frac{2_{\varphi_{X,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}},H_Y=\sum_{i=1}^{4^k}\varphi_{Y,i}\ln\frac{2_{\varphi_{Y,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?H_X=\sum_{i=1}^{4^k}\varphi_{X,i}\ln\frac{2_{\varphi_{X,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}},H_Y=\sum_{i=1}^{4^k}\varphi_{Y,i}\ln\frac{2_{\varphi_{Y,i}}}{\varphi_{X,i}&plus;\varphi_{Y,i}}" title="H_X=\sum_{i=1}^{4^k}\varphi_{X,i}\ln\frac{2_{\varphi_{X,i}}}{\varphi_{X,i}+\varphi_{Y,i}},H_Y=\sum_{i=1}^{4^k}\varphi_{Y,i}\ln\frac{2_{\varphi_{Y,i}}}{\varphi_{X,i}+\varphi_{Y,i}}" /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=S2.k.r(\vartheta_X,\vartheta_Y)=\begin{cases}&space;0&space;&&space;\text{&space;if&space;}&space;\vartheta_X&space;=&space;\vartheta_Y&space;\\&space;\frac{1}{4^{k}}&space;(H_X&space;&plus;H_Y)&plus;2\ln&space;2&space;&&space;\text{&space;else&space;}&space;\end{cases}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?S2.k.r(\vartheta_X,\vartheta_Y)=\begin{cases}&space;0&space;&&space;\text{&space;if&space;}&space;\vartheta_X&space;=&space;\vartheta_Y&space;\\&space;\frac{1}{4^{k}}&space;(H_X&space;&plus;H_Y)&plus;2\ln&space;2&space;&&space;\text{&space;else&space;}&space;\end{cases}" title="S2.k.r(\vartheta_X,\vartheta_Y)=\begin{cases} 0 & \text{ if } \vartheta_X = \vartheta_Y \\ \frac{1}{4^{k}} (H_X +H_Y)+2\ln 2 & \text{ else } \end{cases}" /></a>
 
 ## d2s
 
