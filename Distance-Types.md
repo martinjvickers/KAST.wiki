@@ -16,6 +16,8 @@ Reinert G, Chew D, Sun F (2009) Waterman MS: Alignment-free sequence comparison 
 
 To select D2Star as a distance measurement within KAST, use the `-t D2Star` flag.
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=D_{2}^{*}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X},i&space;\widetilde{C}_{Y},i}{\sqrt{\sqrt{n_{X}P_{X},i}\sqrt{n_{Y}P_{Y},i}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?D_{2}^{*}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X},i&space;\widetilde{C}_{Y},i}{\sqrt{\sqrt{n_{X}P_{X},i}\sqrt{n_{Y}P_{Y},i}}}" title="D_{2}^{*}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X},i \widetilde{C}_{Y},i}{\sqrt{\sqrt{n_{X}P_{X},i}\sqrt{n_{Y}P_{Y},i}}}" /></a>
+
 Reinert G, Chew D, Sun F (2009) Waterman MS: Alignment-free sequence comparison (I): statistics and power. J Comput Biol 12: 1615–1634. 
 
 ## NGD
