@@ -36,7 +36,9 @@ Reinert G, Chew D, Sun F, Waterman MS. Alignment-Free Sequence Comparison (I): S
 
 ## NGD
 
-## bc
+## Bray-Curtis
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=BC_{ij}=&space;\frac{\sum&space;x_{i}-x_{j}}{\sum&space;\left&space;(&space;x_{i}&plus;x_{j}&space;\right&space;)}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?BC_{ij}=&space;\frac{\sum&space;x_{i}-x_{j}}{\sum&space;\left&space;(&space;x_{i}&plus;x_{j}&space;\right&space;)}" title="BC_{ij}= \frac{\sum x_{i}-x_{j}}{\sum \left ( x_{i}+x_{j} \right )}" /></a>
 
 ## DAI
 
