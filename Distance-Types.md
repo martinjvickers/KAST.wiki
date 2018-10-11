@@ -10,6 +10,8 @@ To select d2 as a distance measurement within KAST, use the `-t d2` flag.
 
 To select d2 as a distance measurement within KAST, use the `-t d2s` flag.
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=d_2(C_X,C_Y)=&space;\frac{1}{2}&space;\left&space;(&space;1-&space;\frac{D_2(C_X,C_Y))}{\left&space;(\sqrt{\sum_{i=1}^{4^k}C_{X,i}^{2}&space;}&space;\sqrt{\sum_{i=1}^{4^k}}C_{Y,i}^{2}&space;\right&space;)}&space;\right&space;)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?d_2(C_X,C_Y)=&space;\frac{1}{2}&space;\left&space;(&space;1-&space;\frac{D_2(C_X,C_Y))}{\left&space;(\sqrt{\sum_{i=1}^{4^k}C_{X,i}^{2}&space;}&space;\sqrt{\sum_{i=1}^{4^k}}C_{Y,i}^{2}&space;\right&space;)}&space;\right&space;)" title="d_2(C_X,C_Y)= \frac{1}{2} \left ( 1- \frac{D_2(C_X,C_Y))}{\left (\sqrt{\sum_{i=1}^{4^k}C_{X,i}^{2} } \sqrt{\sum_{i=1}^{4^k}}C_{Y,i}^{2} \right )} \right )" /></a>
+
 Wang Y, Liu L, Chen L, Chen T, Sun F. Comparison of Metatranscriptomic Samples Based on k-Tuple Frequencies. Parkinson J, ed. PLoS ONE. 2014;9(1):e84348. doi:10.1371/journal.pone.0084348.
 
 ## d2star (AKA d2*)
