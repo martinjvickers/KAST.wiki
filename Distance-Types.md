@@ -26,7 +26,7 @@ To select Chebyshev as a distance measurement within KAST, use the `-t chebyshev
 
 ## Normalised Google Distance
 
-To select Normalised Google Distance as a distance measurement within KAST, use the `-t ngd` flag.
+To select Normalised Google Distance [6] as a distance measurement within KAST, use the `-t ngd` flag.
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=NGD_{xy}=&space;\frac{C(xy)-min(C(x),C(y))}{max(C(x),C(y))}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?NGD_{xy}=&space;\frac{C(xy)-min(C(x),C(y))}{max(C(x),C(y))}" title="NGD_{xy}= \frac{C(xy)-min(C(x),C(y))}{max(C(x),C(y))}" /></a>
 
@@ -82,3 +82,6 @@ To select d2star [2] as a distance measurement within KAST, use the `-t d2star` 
 [4]: Bray, J. R. and Curtis, J. T. (1957), An Ordination of the Upland Forest Communities of Southern Wisconsin. Ecological Monographs, 27: 325-349. doi:10.2307/1942268
 
 [5]: Blaisdell B (1986) A measure of the similarity of sets of sequences not requiring sequence alignment. Proc Natl Acad Sci USA 83: 5155–5159.
+
+[6]: R. L. Cilibrasi and P. M. B. Vitanyi, "The Google Similarity Distance," in IEEE Transactions on Knowledge and Data Engineering, vol. 19, no. 3, pp. 370-383, March 2007.
+doi: 10.1109/TKDE.2007.48
