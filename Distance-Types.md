@@ -14,7 +14,7 @@ To select Manhattan as a distance measurement within KAST, use the `-t manhattan
 
 ## d2
 
-To select d2 as a distance measurement within KAST, use the `-t d2` flag.
+To select d2 [5] as a distance measurement within KAST, use the `-t d2` flag.
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=D_{2}(C_{X},C_{Y})=\sum_{i=1}^{4^{k}}C_{X,i}&space;C_{Y,i}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?D_{2}(C_{X},C_{Y})=\sum_{i=1}^{4^{k}}C_{X,i}&space;C_{Y,i}" title="D_{2}(C_{X},C_{Y})=\sum_{i=1}^{4^{k}}C_{X},i C_{Y},i" /></a>
 
@@ -80,3 +80,5 @@ To select d2star [2] as a distance measurement within KAST, use the `-t d2star` 
 [3]: Dai Q, Yang Y, Wang T (2008) Markov model plus k-word distributions: a synergy that produces novel statistical measures for sequence comparison. Bioinformatics 24: 2296–2302.
 
 [4]: Bray, J. R. and Curtis, J. T. (1957), An Ordination of the Upland Forest Communities of Southern Wisconsin. Ecological Monographs, 27: 325-349. doi:10.2307/1942268
+
+[5]: Blaisdell B (1986) A measure of the similarity of sets of sequences not requiring sequence alignment. Proc Natl Acad Sci USA 83: 5155–5159.
