@@ -12,7 +12,7 @@ To select d2 as a distance measurement within KAST, use the `-t d2s` flag.
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=d_2^S(\widetilde{C}_X,\widetilde{C}_Y)=&space;\frac{1}{2}&space;\left&space;(&space;1-&space;\frac{D_2^S(\widetilde{C}_X,\widetilde{C}_Y))}{\left&space;(\sqrt{\sum_{i=1}^{4^k}\frac{\widetilde{C}_{X,i}^{2}}{\widetilde{C}_{X,i}^{2}&plus;\widetilde{C}_{Y,i}^{2}}&space;}&space;\sqrt{\sum_{i=1}^{4^k}}\frac{\widetilde{C}_{Y,i}^{2}}{\widetilde{C}_{X,i}^{2}&plus;\widetilde{C}_{Y,i}^{2}}&space;\right&space;)}&space;\right&space;)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?d_2^S(\widetilde{C}_X,\widetilde{C}_Y)=&space;\frac{1}{2}&space;\left&space;(&space;1-&space;\frac{D_2^S(\widetilde{C}_X,\widetilde{C}_Y))}{\left&space;(\sqrt{\sum_{i=1}^{4^k}\frac{\widetilde{C}_{X,i}^{2}}{\widetilde{C}_{X,i}^{2}&plus;\widetilde{C}_{Y,i}^{2}}&space;}&space;\sqrt{\sum_{i=1}^{4^k}}\frac{\widetilde{C}_{Y,i}^{2}}{\widetilde{C}_{X,i}^{2}&plus;\widetilde{C}_{Y,i}^{2}}&space;\right&space;)}&space;\right&space;)" title="d_2^S(\widetilde{C}_X,\widetilde{C}_Y)= \frac{1}{2} \left ( 1- \frac{D_2^S(\widetilde{C}_X,\widetilde{C}_Y))}{\left (\sqrt{\sum_{i=1}^{4^k}\frac{\widetilde{C}_{X,i}^{2}}{\widetilde{C}_{X,i}^{2}+\widetilde{C}_{Y,i}^{2}} } \sqrt{\sum_{i=1}^{4^k}}\frac{\widetilde{C}_{Y,i}^{2}}{\widetilde{C}_{X,i}^{2}+\widetilde{C}_{Y,i}^{2}} \right )} \right )" /></a>
 
-Wang Y, Liu L, Chen L, Chen T, Sun F. Comparison of Metatranscriptomic Samples Based on k-Tuple Frequencies. Parkinson J, ed. PLoS ONE. 2014;9(1):e84348. doi:10.1371/journal.pone.0084348.
+[1]
 
 ## d2star (AKA d2*)
 
@@ -20,7 +20,7 @@ To select d2 as a distance measurement within KAST, use the `-t d2star` flag.
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=d_2^*(\widetilde{C}_X,\widetilde{C}_Y)=&space;\frac{1}{2}&space;\left&space;(&space;1-&space;\frac{D_2^*(\widetilde{C}_X,\widetilde{C}_Y))}{\left&space;(\sqrt{\sum_{i=1}^{4^k}\frac{\widetilde{C}_{X,i}^{2}}{&space;n_Xp_{X,i}&space;}}&space;\sqrt{\sum_{i=1}^{4^k}\frac{\widetilde{C}_{Y,i}^{2}}{n_Yp_{Y,i}}}&space;\right&space;)}&space;\right&space;)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?d_2^*(\widetilde{C}_X,\widetilde{C}_Y)=&space;\frac{1}{2}&space;\left&space;(&space;1-&space;\frac{D_2^*(\widetilde{C}_X,\widetilde{C}_Y))}{\left&space;(\sqrt{\sum_{i=1}^{4^k}\frac{\widetilde{C}_{X,i}^{2}}{&space;n_Xp_{X,i}&space;}}&space;\sqrt{\sum_{i=1}^{4^k}\frac{\widetilde{C}_{Y,i}^{2}}{n_Yp_{Y,i}}}&space;\right&space;)}&space;\right&space;)" title="d_2^*(\widetilde{C}_X,\widetilde{C}_Y)= \frac{1}{2} \left ( 1- \frac{D_2^*(\widetilde{C}_X,\widetilde{C}_Y))}{\left (\sqrt{\sum_{i=1}^{4^k}\frac{\widetilde{C}_{X,i}^{2}}{ n_Xp_{X,i} }} \sqrt{\sum_{i=1}^{4^k}\frac{\widetilde{C}_{Y,i}^{2}}{n_Yp_{Y,i}}} \right )} \right )" /></a>
 
-Wang Y, Liu L, Chen L, Chen T, Sun F. Comparison of Metatranscriptomic Samples Based on k-Tuple Frequencies. Parkinson J, ed. PLoS ONE. 2014;9(1):e84348. doi:10.1371/journal.pone.0084348.
+[1]
 
 ## D2S
 
@@ -28,7 +28,7 @@ To select D2S as a distance measurement within KAST, use the `-t D2S` flag.
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=D_{2}^{S}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X},i\widetilde{C}_{Y,i}}{\sqrt{\widetilde{C}_{X,i}^{2}&plus;\widetilde{C}_{Y,i}^{2}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?D_{2}^{S}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X,i}\widetilde{C}_{Y,i}}{\sqrt{\widetilde{C}_{X,i}^{2}&plus;\widetilde{C}_{Y,i}^{2}}}" title="D_{2}^{S}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X,i}\widetilde{C}_{Y,i}}{\sqrt{\widetilde{C}_{X,i}^{2}+\widetilde{C}_{Y,i}^{2}}}" /></a>
 
-Reinert G, Chew D, Sun F, Waterman MS. Alignment-Free Sequence Comparison (I): Statistics and Power. Journal of Computational Biology. 2009;16(12):1615-1634. doi:10.1089/cmb.2009.0198.
+[2]
 
 ## D2Star (AKA D2*)
 
@@ -36,7 +36,7 @@ To select D2Star as a distance measurement within KAST, use the `-t D2Star` flag
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=D_{2}^{*}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X,i}&space;\widetilde{C}_{Y,i}}{\sqrt{\sqrt{n_{X}P_{X,i}}\sqrt{n_{Y}P_{Y,i}}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?D_{2}^{*}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X,i}&space;\widetilde{C}_{Y,i}}{\sqrt{\sqrt{n_{X}P_{X,i}}\sqrt{n_{Y}P_{Y,i}}}}" title="D_{2}^{*}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X,i} \widetilde{C}_{Y,i}}{\sqrt{\sqrt{n_{X}P_{X,i}}\sqrt{n_{Y}P_{Y,i}}}}" /></a>
 
-Reinert G, Chew D, Sun F, Waterman MS. Alignment-Free Sequence Comparison (I): Statistics and Power. Journal of Computational Biology. 2009;16(12):1615-1634. doi:10.1089/cmb.2009.0198.
+[2]
 
 ## NGD
 
@@ -63,3 +63,10 @@ Reinert G, Chew D, Sun F, Waterman MS. Alignment-Free Sequence Comparison (I): S
 ## Chebyshev
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=Ch(\mathbf{f}_{X},\mathbf{f}_{Y})=\max_{1\leq&space;i\leq&space;4^k}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Ch(\mathbf{f}_{X},\mathbf{f}_{Y})=\max_{1\leq&space;i\leq&space;4^k}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|" title="Ch(\mathbf{f}_{X},\mathbf{f}_{Y})=\max_{1\leq i\leq 4^k}\left | f_{X,i}-f_{Y,i} \right |" /></a>
+
+
+### References
+
+[1] Wang Y, Liu L, Chen L, Chen T, Sun F. Comparison of Metatranscriptomic Samples Based on k-Tuple Frequencies. Parkinson J, ed. PLoS ONE. 2014;9(1):e84348. doi:10.1371/journal.pone.0084348.
+
+[2] Reinert G, Chew D, Sun F, Waterman MS. Alignment-Free Sequence Comparison (I): Statistics and Power. Journal of Computational Biology. 2009;16(12):1615-1634. doi:10.1089/cmb.2009.0198.
