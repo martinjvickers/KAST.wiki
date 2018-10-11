@@ -1,3 +1,5 @@
+Here you will find complete descriptions of all the alignment-free distance measures implemented with KAST along with references.  
+
 ## d2
 
 To select d2 as a distance measurement within KAST, use the `-t d2` flag.
