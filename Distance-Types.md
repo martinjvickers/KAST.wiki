@@ -18,6 +18,8 @@ Wang Y, Liu L, Chen L, Chen T, Sun F. Comparison of Metatranscriptomic Samples B
 
 To select d2 as a distance measurement within KAST, use the `-t d2star` flag.
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=d_2^*(\widetilde{C}_X,\widetilde{C}_Y)=&space;\frac{1}{2}&space;\left&space;(&space;1-&space;\frac{D_2^*(\widetilde{C}_X,\widetilde{C}_Y))}{\left&space;(\sqrt{\sum_{i=1}^{4^k}\frac{\widetilde{C}_{X,i}^{2}}{&space;n_Xp_{X,i}&space;}}&space;\sqrt{\sum_{i=1}^{4^k}\frac{\widetilde{C}_{Y,i}^{2}}{n_Yp_{Y,i}}}&space;\right&space;)}&space;\right&space;)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?d_2^*(\widetilde{C}_X,\widetilde{C}_Y)=&space;\frac{1}{2}&space;\left&space;(&space;1-&space;\frac{D_2^*(\widetilde{C}_X,\widetilde{C}_Y))}{\left&space;(\sqrt{\sum_{i=1}^{4^k}\frac{\widetilde{C}_{X,i}^{2}}{&space;n_Xp_{X,i}&space;}}&space;\sqrt{\sum_{i=1}^{4^k}\frac{\widetilde{C}_{Y,i}^{2}}{n_Yp_{Y,i}}}&space;\right&space;)}&space;\right&space;)" title="d_2^*(\widetilde{C}_X,\widetilde{C}_Y)= \frac{1}{2} \left ( 1- \frac{D_2^*(\widetilde{C}_X,\widetilde{C}_Y))}{\left (\sqrt{\sum_{i=1}^{4^k}\frac{\widetilde{C}_{X,i}^{2}}{ n_Xp_{X,i} }} \sqrt{\sum_{i=1}^{4^k}\frac{\widetilde{C}_{Y,i}^{2}}{n_Yp_{Y,i}}} \right )} \right )" /></a>
+
 Wang Y, Liu L, Chen L, Chen T, Sun F. Comparison of Metatranscriptomic Samples Based on k-Tuple Frequencies. Parkinson J, ed. PLoS ONE. 2014;9(1):e84348. doi:10.1371/journal.pone.0084348.
 
 ## D2S
