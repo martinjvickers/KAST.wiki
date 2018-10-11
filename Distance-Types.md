@@ -50,7 +50,7 @@ To select Chebyshev as a distance measurement within KAST, use the `-t chebyshev
 
 ## D2S
 
-To select D2S [2] as a distance measurement within KAST, use the `-t D2S` flag.
+To select D2S [2][2] as a distance measurement within KAST, use the `-t D2S` flag.
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=D_{2}^{S}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X},i\widetilde{C}_{Y,i}}{\sqrt{\widetilde{C}_{X,i}^{2}&plus;\widetilde{C}_{Y,i}^{2}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?D_{2}^{S}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X,i}\widetilde{C}_{Y,i}}{\sqrt{\widetilde{C}_{X,i}^{2}&plus;\widetilde{C}_{Y,i}^{2}}}" title="D_{2}^{S}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X,i}\widetilde{C}_{Y,i}}{\sqrt{\widetilde{C}_{X,i}^{2}+\widetilde{C}_{Y,i}^{2}}}" /></a>
 
