@@ -47,3 +47,5 @@ Reinert G, Chew D, Sun F, Waterman MS. Alignment-Free Sequence Comparison (I): S
 <a href="https://www.codecogs.com/eqnedit.php?latex=Ma(\mathbf{f}_{X},\mathbf{f}_{Y})=\sum_{i=1}^{4^{k}}\left&space;|&space;f_{X},i-f_{Y,i}&space;\right&space;|" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Ma(\mathbf{f}_{X},\mathbf{f}_{Y})=\sum_{i=1}^{4^{k}}\left&space;|&space;f_{X},i-f_{Y,i}&space;\right&space;|" title="Ma(\mathbf{f}_{X},\mathbf{f}_{Y})=\sum_{i=1}^{4^{k}}\left | f_{X},i-f_{Y,i} \right |" /></a>
 
 ## Chebyshev
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=Ch(\mathbf{f}_{X},\mathbf{f}_{Y})=\max_{1\leq&space;i\leq&space;4^k}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Ch(\mathbf{f}_{X},\mathbf{f}_{Y})=\max_{1\leq&space;i\leq&space;4^k}\left&space;|&space;f_{X,i}-f_{Y,i}&space;\right&space;|" title="Ch(\mathbf{f}_{X},\mathbf{f}_{Y})=\max_{1\leq i\leq 4^k}\left | f_{X,i}-f_{Y,i} \right |" /></a>
