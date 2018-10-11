@@ -8,6 +8,7 @@
 
 To select D2S as a distance measurement within KAST, use the `-t D2S` flag.
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=D_{2}^{S}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X},i\widetilde{C}_{Y},i}{\sqrt{\widetilde{C}_{X}^{2},i&plus;\widetilde{C}_{Y}^{2},i}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?D_{2}^{S}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X},i\widetilde{C}_{Y},i}{\sqrt{\widetilde{C}_{X}^{2},i&plus;\widetilde{C}_{Y}^{2},i}}" title="D_{2}^{S}(\widetilde{C}_{X},\widetilde{C}_{Y})=\sum_{i=1}^{4^{k}}\frac{\widetilde{C}_{X},i\widetilde{C}_{Y},i}{\sqrt{\widetilde{C}_{X}^{2},i+\widetilde{C}_{Y}^{2},i}}" /></a>
 
 Reinert G, Chew D, Sun F (2009) Waterman MS: Alignment-free sequence comparison (I): statistics and power. J Comput Biol 12: 1615–1634. 
 
