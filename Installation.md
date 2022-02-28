@@ -2,15 +2,30 @@
 
 There is a maintained version of KAST on biocontainers which can be used with docker. To use this, assuming docker is installed, you need to pull the container. NOTE: you need to specify the version tag like so;
 
-`$ docker pull biocontainers/kast:v1.0.0_cv1`
+`martin@desktop:~$ docker pull biocontainers/kast:v1.0.0_cv1`
 
 You may need to do this with administator permissions/`sudo`, e.g.
 
-`$ sudo docker pull biocontainers/kast:v1.0.0_cv1`
+`martin@desktop:~$ sudo docker pull biocontainers/kast:v1.0.0_cv1`
 
 For a list of KAST biocontainer version tags, visit here;
 
 [https://hub.docker.com/r/biocontainers/kast/tags](https://hub.docker.com/r/biocontainers/kast/tags)
+
+## Compile the github master branch from source (ubuntu example)
+
+An example of compiling from source using a modern version of ubuntu (16.04+) is described below. 
+
+```
+martin@desktop:~$ sudo apt-get install git g++ build-essential cmake zlib1g-dev libbz2-dev libboost-all-dev
+martin@desktop:~$ git clone https://github.com/seqan/seqan.git seqan
+martin@desktop:~$ git clone https://github.com/martinjvickers/KAST.git
+martin@desktop:~$ cd KAST
+martin@desktop:~$ cmake ../KAST -DCMAKE_MODULE_PATH=../seqan/util/cmake -DSEQAN_INCLUDE_PATH=../seqan/include -DCMAKE_CXX_FLAGS=-std=c++14 -DCMAKE_BUILD_TYPE=Release
+martin@desktop:~$ make
+```
+
+This creates a binary file which you can either run from it's current location, or copy to `/usr/local/bin/` for global access on your machine or copied to `~/bin` for local access. This is explained further in [Making KAST accessible in your local environment](https://github.com/martinjvickers/KAST/wiki/Installation/_edit#making-kast-accessible-in-your-local-environment)
 
 ## Static Binary Quick start
 
@@ -131,7 +146,3 @@ VERSION
     SeqAn version: 2.2.1
 
 ```
-
-## Install from Source
-
-TODO
