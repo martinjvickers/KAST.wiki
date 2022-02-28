@@ -1,3 +1,17 @@
+## Using biocontainers with docker
+
+There is a maintained version of KAST on biocontainers which can be used with docker. To use this, assuming docker is installed, you need to pull the container. NOTE: you need to specify the version tag like so;
+
+`$ docker pull biocontainers/kast:v1.0.0_cv1`
+
+You may need to do this with administator permissions/`sudo`, e.g.
+
+`$ sudo docker pull biocontainers/kast:v1.0.0_cv1`
+
+For a list of KAST biocontainer version tags, visit here;
+
+[https://hub.docker.com/r/biocontainers/kast/tags](https://hub.docker.com/r/biocontainers/kast/tags)
+
 ## Static Binary Quick start
 
 This is the easiest way to use KAST if you are starting out and your system is compatible with this. All you need to so is download the latest release and copy this either into your working directory for you to use.
