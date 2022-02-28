@@ -1,3 +1,37 @@
+# Introduction
+
+There are several ways to install KAST, allowing flexibility for users of systems administrators to get access to the software. If you have problems with any installation method or wish me to set up another installation method, please raise a github [issue](https://github.com/martinjvickers/KAST/issues). 
+
+## Static Binary Quick start
+
+This is the easiest way to use KAST if you are starting out and your system is compatible with this. All you need to so is download the latest release and copy this either into your working directory for you to use.
+
+* Download the the latest release using `wget` 
+* Use `tar xvfz` to uncompress and extract the binary
+* Run the program
+
+e.g.
+
+```
+mjv08@lantern:~$ wget https://github.com/martinjvickers/KAST/releases/download/1.0.0/KAST_v1.0.0.tar.gz
+--2022-02-28 13:52:43--  https://github.com/martinjvickers/KAST/releases/download/1.0.0/KAST_v1.0.0.tar.gz
+Resolving github.com (github.com)... 140.82.121.4
+...
+HTTP request sent, awaiting response... 200 OK
+Length: 305060 (298K) [application/octet-stream]
+Saving to: ‘KAST_v1.0.0.tar.gz’
+
+KAST_v1.0.0.tar.gz                   100%[======================================================================>] 297.91K  --.-KB/s    in 0.08s
+
+2022-02-28 13:52:44 (3.79 MB/s) - ‘KAST_v1.0.0.tar.gz’ saved [305060/305060]
+
+mjv08@lantern:~$ tar xvfz KAST_v1.0.0.tar.gz
+kast
+mjv08@lantern:~$ ./kast --version
+kast version: 1.0.0
+SeqAn version: 2.4.0
+```
+
 ## Using biocontainers with docker
 
 There is a maintained version of KAST on biocontainers which can be used with docker. To use this, assuming docker is installed, you need to pull the container. NOTE: you need to specify the version tag like so;
@@ -26,46 +60,6 @@ martin@desktop:~$ make
 ```
 
 This creates a binary file which you can either run from it's current location, or copy to `/usr/local/bin/` for global access on your machine or copied to `~/bin` for local access. This is explained further in [Making KAST accessible in your local environment](https://github.com/martinjvickers/KAST/wiki/Installation/_edit#making-kast-accessible-in-your-local-environment)
-
-## Static Binary Quick start
-
-This is the easiest way to use KAST if you are starting out and your system is compatible with this. All you need to so is download the latest release and copy this either into your working directory for you to use.
-
-* Download the the latest release using `wget` 
-* Use `tar xvfz` to uncompress and extract the binary
-* Run the program
-
-e.g.
-
-```
-martin@desktop:~$ wget https://github.com/martinjvickers/KAST/releases/download/testing_0.0.6/KAST_testing_0.0.6.tar.gz
---2017-03-15 09:47:38--  https://github.com/martinjvickers/KAST/releases/download/testing_0.0.6/KAST_testing_0.0.6.tar.gz
-Resolving github.com (github.com)... 192.30.253.113, 192.30.253.112
-Connecting to github.com (github.com)|192.30.253.113|:443... connected.
-...
-HTTP request sent, awaiting response... 200 OK
-Length: 1151139 (1.1M) [application/octet-stream]
-Saving to: ‘kast_testing_0.0.6.tar.gz’
-
-100%[======================================>] 1,151,139   1.15MB/s   in 1.0s   
-
-2017-03-15 09:47:41 (1.15 MB/s) - ‘KAST_testing_0.0.6.tar.gz’ saved [1151139/1151139]
-
-martin@desktop:~$ tar xvfz KAST_testing_0.0.6.tar.gz 
-kast
-martin@desktop:~$ ./kast 
-KAST - Alignment-free sequence comparison.
-===========================================
-    kast -q query.fasta -r reference.fasta -o results.txt [OPTIONS]
-    kast -p mydata.fasta -o results.txt [OPTIONS]
-    Try 'kast --help' for more information.
-
-VERSION
-    Last update: March 2017
-    KAST version: 0.0.5
-    SeqAn version: 2.2.1
-
-```
 
 ## Making KAST accessible in your local environment
 
