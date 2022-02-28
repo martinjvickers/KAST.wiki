@@ -1,6 +1,8 @@
 # Introduction
 
-There are several ways to install KAST, allowing flexibility for users of systems administrators to get access to the software. If you have problems with any installation method or wish me to set up another installation method, please raise a github [issue](https://github.com/martinjvickers/KAST/issues). 
+There are several ways to install KAST, allowing flexibility for users of systems administrators to get access to the software. 
+
+If you have problems with any installation method or wish me to set up another installation method, please raise a github [issue](https://github.com/martinjvickers/KAST/issues). 
 
 ## Static Binary Quick start
 
@@ -34,7 +36,11 @@ SeqAn version: 2.4.0
 
 ## Using biocontainers with docker
 
-There is a maintained version of KAST on biocontainers which can be used with docker. To use this, assuming docker is installed, you need to pull the container. NOTE: you need to specify the version tag like so;
+There is a maintained version of KAST on biocontainers which can be used with docker. We will assume you've already installed docker.
+
+### Pull the container
+
+To pull the container, you need to specify the version tag like so;
 
 `martin@desktop:~$ docker pull biocontainers/kast:v1.0.0_cv1`
 
@@ -45,6 +51,25 @@ You may need to do this with administator permissions/`sudo`, e.g.
 For a list of KAST biocontainer version tags, visit here;
 
 [https://hub.docker.com/r/biocontainers/kast/tags](https://hub.docker.com/r/biocontainers/kast/tags)
+
+### Running KAST using the docker container
+
+To use the `docker run` you may need your `IMAGE ID` value which can be obtained using `docker images`;
+
+```
+martin@desktop:~$ sudo docker images
+[sudo] password for mvickers:
+REPOSITORY           TAG          IMAGE ID       CREATED       SIZE
+biocontainers/kast   v1.0.0_cv1   5b7fb175b742   5 days ago    3.06GB
+```
+
+and then `docker run` can be used to run kast commands
+
+```
+martin@desktop:~$ sudo docker run 5b7fb175b742 kast --version
+kast version: 1.0.0
+SeqAn version: 2.4.0
+```
 
 ## Compile the github master branch from source (ubuntu example)
 
@@ -93,9 +118,9 @@ KAST - Alignment-free sequence comparison.
     Try 'kast --help' for more information.
 
 VERSION
-    Last update: March 2017
-    kast version: 0.0.5
-    SeqAn version: 2.2.1
+    Last update: Feb 2022
+    kast version: 1.0.0
+    SeqAn version: 2.4.0
 ```
 
 all is ready. However if that doesn't work you will need to add the `~/bin` directory to your library path. To check your library path, type the following;
@@ -121,7 +146,7 @@ Using your favourite command line text editor e.g. `nano`, `vi`, `emacs` etc., o
 You can move or copy `kast` into your `/usr/local/bin` directory.
 
 ```
-martin@desktop:~$ tar xvfz KAST_testing_0.0.6.tar.gz 
+martin@desktop:~$ tar xvfz KAST_v1.0.0.tar.gz
 kast
 martin@desktop:~$ kast
 kast: command not found
@@ -135,8 +160,8 @@ kast - Alignment-free sequence comparison.
     Try 'kast --help' for more information.
 
 VERSION
-    Last update: March 2017
-    kast version: 0.0.5
-    SeqAn version: 2.2.1
+    Last update: Feb 2022
+    kast version: 1.0.0
+    SeqAn version: 2.4.0
 
 ```
