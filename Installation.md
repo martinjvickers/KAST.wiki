@@ -52,6 +52,14 @@ For a list of KAST biocontainer version tags, visit here;
 
 [https://hub.docker.com/r/biocontainers/kast/tags](https://hub.docker.com/r/biocontainers/kast/tags)
 
+### Docker on a Apple Mac
+
+The authors don't have access to a Apple devices however it is possible to install KAST using the docker image. To install docker on your Mac computer please refer to the instructions on the docker website;
+
+[https://docs.docker.com/desktop/mac/install/](https://docs.docker.com/desktop/mac/install/)
+
+If you have success compiling KAST from source using SeqAn on a Mac, we'd very much welcome a pull request with install instructions.
+
 ### Running KAST using the docker container
 
 To use the `docker run` you may need your `IMAGE ID` value which can be obtained using `docker images`;
